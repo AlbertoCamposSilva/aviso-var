@@ -20,7 +20,7 @@
   ol li { counter-increment:passo; position:relative; padding:0 0 14px 44px; }
   ol li::before { content:counter(passo); position:absolute; left:0; top:-2px; width:30px; height:30px; border-radius:50%; background:var(--azul); color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; }
   .ui { font-weight:600; background:#eef2f6; border:1px solid var(--borda); border-radius:6px; padding:1px 7px; white-space:nowrap; }
-  .alerta { border:2px solid #c2410c; background:#fff7ed; color:#7c2d12; border-radius:10px; padding:16px 18px; margin:22px 0 6px; }
+  .alerta { border:2px solid #c2410c; background:#fff7ed; color:#7c2d12; border-radius:10px; padding:16px 18px; margin:18px 0 18px; }
   .alerta strong.titulo { display:block; font-size:1.05rem; margin-bottom:6px; color:#9a3412; }
   .alerta p { margin:0 0 8px; } .alerta p:last-child { margin:0; }
   small { display:block; color:var(--suave); margin-top:18px; border-top:1px solid var(--borda); padding-top:14px; }
@@ -32,6 +32,11 @@
     <span class="selo">Mudança de endereço</span>
     <h1>VAR CNPq mudou de endereço</h1>
     <p>O VAR CNPq (Vetor Assistente de Respostas) agora funciona <strong>somente na rede interna do CNPq</strong>. Este endereço (<strong>var.albertocampos.com.br</strong>) não é mais usado.</p>
+    <div class="alerta" role="alert">
+      <strong class="titulo">⚠ Atenção: não funciona pela VPN</strong>
+      <p>O sistema só abre em computadores ligados <strong>diretamente à rede interna do CNPq</strong>, como o seu computador no prédio do CNPq.</p>
+      <p><strong>Fora do CNPq:</strong> conecte-se ao seu computador do CNPq pela <strong>Área de Trabalho Remota</strong> e abra o link nesse computador. Abrir o link no seu próprio computador, mesmo conectado à VPN, não funciona.</p>
+    </div>
     <div class="aviso">Os endereços corretos dos sistemas da DCTI estão <strong>sempre atualizados no Microsoft Teams</strong>, na página <strong>Aplicativos</strong> do canal da DCTI.</div>
     <h2>Como encontrar o endereço correto</h2>
     <ol>
@@ -42,11 +47,6 @@
       <li>Na página <strong>Aplicativos do SEADM-DCTI</strong>, procure <strong>VAR CNPq</strong> e clique no link indicado em <strong>“Como entrar”</strong>.</li>
     </ol>
     <p>Dica: depois de abrir o sistema, salve o endereço nos favoritos do navegador.</p>
-    <div class="alerta" role="alert">
-      <strong class="titulo">⚠ Atenção: não funciona pela VPN</strong>
-      <p>O sistema só abre em computadores ligados <strong>diretamente à rede interna do CNPq</strong>, como o seu computador no prédio do CNPq.</p>
-      <p><strong>Fora do CNPq:</strong> conecte-se ao seu computador do CNPq pela <strong>Área de Trabalho Remota</strong> e abra o link nesse computador. Abrir o link no seu próprio computador, mesmo conectado à VPN, não funciona.</p>
-    </div>
   </div>
 </main>
 </body>
